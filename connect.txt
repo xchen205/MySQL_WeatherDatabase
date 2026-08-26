@@ -1,0 +1,3 @@
+jdbc:mysql://localhost:3306/cs425proj
+user
+qsc123456
