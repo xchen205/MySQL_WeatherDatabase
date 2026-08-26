@@ -1,6 +1,6 @@
-DROP DATABASE IF EXISTS cs425proj;
-CREATE DATABASE cs425proj;
-USE cs425proj;
+DROP DATABASE IF EXISTS csWeatherBaseproj;
+CREATE DATABASE csWeatherBaseproj;
+USE csWeatherBaseproj;
 
 CREATE TABLE location (
   county_name varchar(50) NOT NULL,
